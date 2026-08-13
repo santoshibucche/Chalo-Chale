@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHALE CHALO APP</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+</head>
+
+<body>
+  <div class="container">
+    <!-- ==nav start== -->
+    <div class="row">
+      <div class="col-md-12">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+          <div class="container">
+            <a class="navbar-brand fw-bold" href="#">CHALO CHALE</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01"
+              aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                  <a class="nav-link active" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="destinations.html">Destinations</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="packages.html">Packages</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="booking.html">Booking</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+              </ul>
+
+              <a href="signup.html" class="btn btn-warning ms-lg-3">Signup</a>
+              <a href="login.html" class="btn btn-warning ms-lg-3">Login</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+
+      <!-- ==== nav end ==== -->
+
+
+      <div class="container">
+        <section class="py-5 bg-light text-center">
+          <h1 class="fw-bold">Book Yoour Trip</h1>
+          <p class="text-muted">Fill the form and submit your travel request</p>
+        </section>
+
+        <section class="py-5">
+          <div class="container">
+            <div class="row justify-content-center">
+              <div class="col-12 col-md-8 col-lg-6">
+                <div class="card shadow-lg p-4 rounded-4">
+                  <h3 class="text-center fw-bold mb-4">Booking Form</h3>
+
+
+                  <!-- form started name and email -->
+                  <form>
+                    <div class="row">
+                      <div class="col-md-6">
+                        <label for="validationCustom01" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" required>
+                      </div>
+                      <div class="col-md-6">
+                        <label for="validationCustom02" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" required>
+                      </div>
+                    </div>
+
+
+                    <!-- destination select -->
+                    <div class="row">
+                      <div class="col-12 col-md-8 col-lg-6">
+                        <label class="form-label">Select Destination</label>
+                        <select class="form-select">
+                          <option>Goa</option>
+                          <option>Manali</option>
+                          <option>Jaipur</option>
+                          <option>Delhi</option>
+                          <option>Mumbai</option>
+                          <option>Kerala</option>
+                        </select>
+                      </div>
+
+
+
+                      <!-- date div -->
+                      <div class="col-12 col-md-8 col-lg-6">
+                        <label class="form-label">Travel Date</label>
+                        <input type="date" class="form-control">
+
+                      </div>
+
+
+                      <!-- number of people -->
+                      <div class="mb-3">
+                        <label class="form-label">Number Of People</label>
+                        <input type="number" class="form-control" placeholder="Enter Number Of People">
+                      </div>
+
+                      <div class="mb-3">
+                        <label class="form-label">Message / Requirements</label>
+                        <textarea class="form-control" rows=4 placeholder="Enter Any Travel Requirement"></textarea>
+                      </div>
+
+                    </div>
+
+                    <button type="submit" class="btn btn-success w-100">Submit Booking Request</button>
+
+                  </form>
+                </div>
+              </div>
+            </div>
+
+
+          </div>
+      </div>
+
+      </section>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+    <footer class="footer bg-dark py-3">
+      <h5 class="para text-white text-center">
+        &copy;2026 CHALE-CHALO app design with bootstrap
+      </h5>
+    </footer>
+  </div>
+</body>
+
+</html>
